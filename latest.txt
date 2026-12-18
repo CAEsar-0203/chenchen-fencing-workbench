@@ -1,4 +1,4 @@
 # 宸宸击剑工作台 · 每日快照下载指针（由爱特每晚自动更新）
-js=https://aka.doubaocdn.com/s/LrMJz3ae40
-html=https://aka.doubaocdn.com/s/u2IIuVyasN
-snapshot=2026-12-17 22:10
+js=https://aka.doubaocdn.com/s/8naG5Xw3pp
+html=https://aka.doubaocdn.com/s/shxQNVqhV6
+snapshot=2026-12-18 22:04
